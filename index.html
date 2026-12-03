@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f2e8">
+  <meta name="description" content="Independent Grade 6 practice in averages and data. Work through illustrated story problems and TKA-style questions at your own pace.">
+  <title>The Data Lab · Field Missions</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="graph-missions.js" defer></script>
+  <script src="missions.js" defer></script>
+  <script src="evidence-tools.js" defer></script>
+  <script src="graph-visuals.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#mission-heading">Skip to the question</a>
+  <header class="topbar">
+    <div class="top-content">
+      <div class="brand"><span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i></span><span>The Data Lab<strong>Field Missions</strong></span></div>
+      <div class="top-tools">
+        <div class="progress-block"><strong id="progress-label">0 / 23 solved</strong><progress id="progress" value="0" max="23" aria-label="Questions solved"></progress></div>
+        <button class="plain-button glossary-button" type="button" data-dialog="glossary">Key terms</button>
+      </div>
+    </div>
+  </header>
+  <main id="workbench">
+    <div class="session-line">
+      <span id="position-label">Question 1 of 23</span>
+      <span class="session-duration">Grade 6</span>
+    </div>
+    <nav class="number-nav" id="question-list" aria-label="Go to a question"></nav>
+    <div class="desk" id="desk"></div>
+    <noscript>This practice site needs JavaScript to show questions and check answers.</noscript>
+    <footer class="footer">
+      <span>Progress is saved in this browser.</span>
+      <button type="button" class="teacher-link" data-dialog="teacher">Teacher Pass</button>
+    </footer>
+  </main>
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <div class="dialog-head"><h2 id="dialog-title"></h2><form method="dialog"><button class="plain-button close" aria-label="Close">×</button></form></div>
+    <div id="dialog-body"></div>
+  </dialog>
+</body>
+</html>
